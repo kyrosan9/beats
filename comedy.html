@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<style>
+  body{ margin:0; background:#0f1115; font-family: Arial, Helvetica, sans-serif; color:white; }
+  .header{ background:#1b1f26; margin:40px; padding:40px; border-radius:22px; text-align:center; box-shadow:0 6px 12px rgba(0,0,0,0.5); }
+  
+  /* Grid for 2 movies per page */
+  .list{ padding:40px; display:grid; grid-template-columns: 1fr 1fr; gap:30px; }
+  
+  .artist{ display:flex; flex-direction: column; background:#1b1f26; padding:20px; border-radius:20px; border:2px solid #4da3ff; box-shadow:0 6px 12px rgba(0,0,0,0.4); transition: transform 0.3s ease; }
+  .artist:hover{ transform: translateY(-5px); box-shadow: 0 12px 28px rgba(77, 163, 255, 0.45); }
+  
+  /* Video scaling */
+  .video-box { width: 100%; aspect-ratio: 16/9; margin-bottom: 15px; border-radius: 10px; overflow: hidden; }
+  iframe { width: 100%; height: 100%; border: none; }
+
+  .artist h3{ margin:0 0 10px 0; color:white; }
+  .artist p{ margin:5px 0; color:#ddd; font-size: 14px; }
+  .back{ display:block; width:200px; margin:40px auto; text-align:center; padding:12px 20px; background:#5fa3a2; color:#0f1115; text-decoration:none; border-radius:16px; font-weight:bold; }
+  .back:hover{ background-color:#4da3ff; }
+   
+/* Back to Home button */
+.back-home{
+  display:block;
+  width:200px;
+  margin:40px auto;
+  text-align:center;
+  padding:12px;
+  background:#5fa3a2;
+  color:#0f1115;
+  text-decoration:none;
+  border-radius:30px;
+  font-weight:bold;
+  box-shadow:0 4px 6px rgba(0,0,0,0.3);
+  transition: transform 0.3s ease, background-color 0.3s ease, box-shadow 0.3s ease;
+}
+
+.back-home:hover{
+  transform: translateY(-3px);
+  background-color:#4da3ff
+;
+  box-shadow:0 8px 16px rgba(0,0,0,0.5);
+}
+  
+</style>
+</head>
+<body>
+
+<div class="header">
+  <h1>Comedy</h1>
+  <p>Favorite Movies by Genre</p>
+</div>
+
+<div class="list">
+  <div class="artist">
+    <div class="video-box">
+      <iframe width="560" height="315" src="https://www.youtube.com/embed/SCTzYY95Aw4?si=8lrl_FMUs4H5IBuC&amp;start=4" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+    </div>
+    <h3>Rush Hour</h3>
+    <p>A loyal Hong Kong inspector teams up with a reckless LAPD detective to rescue a kidnapped girl.</p>
+    <p><strong>Director:</strong> Brett Ratner</p>
+    <p><strong>Stars:</strong> Jackie Chan, Chris Tucker</p>
+  </div>
+
+  <div class="artist">
+    <div class="video-box">
+      <iframe width="560" height="315" src="https://www.youtube.com/embed/MxEw3elSJ8M?si=VXr4G618p1HrbBCo&amp;start=3" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+    </div>
+    <h3>Central Intelligence</h3>
+    <p>A mild-mannered accountant is lured into the world of international espionage by a former classmate.</p>
+    <p><strong>Director:</strong> Rawson Marshall Thurber</p>
+    <p><strong>Stars:</strong> Dwayne Johnson, Kevin Hart</p>
+  </div>
+</div>
+
+<a href="films.html" class="back">← Back to Films</a>
+</body>
+</html>

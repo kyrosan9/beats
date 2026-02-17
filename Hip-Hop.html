@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Hip-Hop Favorites</title>
+
+<style>
+body{
+  margin:0;
+  background:#0f1115;
+  font-family: Arial, Helvetica, sans-serif;
+  color:white;
+}
+
+/* Header */
+.header{
+  background:#1b1f26;
+  margin:40px;
+  padding:40px;
+  border-radius:22px;
+  text-align:center;
+  box-shadow: 0 6px 12px rgba(0,0,0,0.5);
+}
+
+.list{
+  padding:40px;
+  display:flex;
+  flex-direction:column;
+  gap:30px;
+}
+
+/* Artist Card */
+.artist{
+  display:flex;
+  gap:20px;
+  background:#1b1f26;
+  padding:20px;
+  border-radius:20px;
+  border:2px solid #4da3ff;
+  box-shadow:0 6px 12px rgba(0,0,0,0.4);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  cursor: pointer;
+}
+
+.artist:hover{
+  transform: translateY(-5px);
+  box-shadow: 0 12px 28px #4da3ff;
+}
+
+.artist img{
+  width:140px;
+  height:140px;
+  border-radius:50%;
+  object-fit:cover;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.artist img:hover{
+  transform: scale(1.05);
+  box-shadow: 0 10px 20px #4da3ff;
+}
+
+.artist h3{
+  margin:0 0 10px 0;
+  color:white;
+}
+
+.artist p{
+  margin:5px 0;
+  color:#ddd;
+}
+
+/* Buttons */
+a.song-btn, .back{
+  display:inline-block;
+  padding:12px 20px;
+  background:#5fa3a2;
+  color:#0f1115;
+  text-decoration:none;
+  border-radius:16px;
+  font-weight:bold;
+  box-shadow:0 4px 6px rgba(0,0,0,0.3);
+  transition: transform 0.2s ease, background-color 0.2s ease, box-shadow 0.2s ease;
+  margin-right:10px;
+}
+
+a.song-btn:hover, .back:hover{
+  transform: translateY(-3px);
+  background-color:#4da3ff;
+  box-shadow:0 8px 16px rgba(0,0,0,0.5);
+}
+
+/* Back Button */
+.back{
+  display:block;
+  width:200px;
+  margin:40px auto;
+  text-align:center;
+}
+</style>
+</head>
+
+<body>
+
+<div class="header">
+  <h1>Hip-Hop Faves</h1>
+  <p>Rhythmic music and culture rooted in rap, beats, and street expression.</p>
+</div>
+
+<div class="list">
+
+<div class="artist">
+  <img src="kendricklamar.jpg" alt="Kendrick Lamar">
+  <div>
+    <h3>Kendrick Lamar</h3>
+    <p>A Pulitzer Prize-winning rapper and elite lyricist.</p>
+    <strong>Featured Songs:</strong>
+    <p>
+      <a class="song-btn" href="https://open.spotify.com/track/0aB0v4027ukVziUGwVGYpG?si=8bc05d8c10874e30" target="_blank">tv off</a>
+      <a class="song-btn" href="https://open.spotify.com/track/6AI3ezQ4o3HUoP6Dhudph3?si=6e21a35b8c944ea0" target="_blank">Not Like Us</a>
+    </p>
+  </div>
+</div>
+
+<div class="artist">
+  <img src="future.jpg" alt="Future">
+  <div>
+    <h3>Future</h3>
+    <p>Influential pioneer of modern Trap and melodic rap.</p>
+    <strong>Featured Songs:</strong>
+    <p>
+      <a class="song-btn" href="https://open.spotify.com/track/2tudvzsrR56uom6smgOcSf?si=448fae16440f4c26" target="_blank">Like That</a>
+      <a class="song-btn" href="https://open.spotify.com/track/0VgkVdmE4gld66l8iyGjgx?si=5f86d3fd70514da2" target="_blank">Mask Off</a>
+    </p>
+  </div>
+</div>
+
+<div class="artist">
+  <img src="nlechoppa.jpg" alt="NLE Choppa">
+  <div>
+    <h3>NLE Choppa</h3>
+    <p>Up-and-coming rapper known for high-energy bangers and catchy flows.</p>
+    <strong>Featured Songs:</strong>
+    <p>
+      <a class="song-btn" href="https://open.spotify.com/track/5i3ua8rBBy0PY4vFnxiIAn?si=ed9ac3b77d804fbb" target="_blank">Shotta Flow 6</a>
+      <a class="song-btn" href="https://open.spotify.com/track/0o1OygFF2qOOh5e3s7rNd1?si=632fab690a3b4091" target="_blank">Shotta Flow 8</a>
+    </p>
+  </div>
+</div>
+
+</div>
+
+<a href="MyBeats.html" class="back">← Back to My Beats</a>
+
+</body>
+</html>

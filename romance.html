@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<style>
+  body{ margin:0; background:#0f1115; font-family: Arial, Helvetica, sans-serif; color:white; }
+  .header{ background:#1b1f26; margin:40px; padding:40px; border-radius:22px; text-align:center; box-shadow:0 6px 12px rgba(0,0,0,0.5); }
+  
+  /* Grid for 2 movies per page */
+  .list{ padding:40px; display:grid; grid-template-columns: 1fr 1fr; gap:30px; }
+  
+  .artist{ display:flex; flex-direction: column; background:#1b1f26; padding:20px; border-radius:20px; border:2px solid #4da3ff; box-shadow:0 6px 12px rgba(0,0,0,0.4); transition: transform 0.3s ease; }
+  .artist:hover{ transform: translateY(-5px); box-shadow: 0 12px 28px rgba(77, 163, 255, 0.45); }
+  
+  /* Video scaling */
+  .video-box { width: 100%; aspect-ratio: 16/9; margin-bottom: 15px; border-radius: 10px; overflow: hidden; }
+  iframe { width: 100%; height: 100%; border: none; }
+
+  .artist h3{ margin:0 0 10px 0; color:white; }
+  .artist p{ margin:5px 0; color:#ddd; font-size: 14px; }
+  .back{ display:block; width:200px; margin:40px auto; text-align:center; padding:12px 20px; background:#5fa3a2; color:#0f1115; text-decoration:none; border-radius:16px; font-weight:bold; }
+  .back:hover{ background-color:#4da3ff; }
+</style>
+</head>
+<body>
+
+
+<div class="header">
+  <h1>Romance</h1>
+  <p>Favorite Movies by Genre</p>
+</div>
+
+<div class="list">
+  <div class="artist">
+    <iframe width="560" height="315" src="https://www.youtube.com/embed/BjJcYdEOI0k?si=LZFSI9PbeTaiWHsC&amp;start=2" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+    <div>
+      <h3>The Notebook</h3>
+      <p>An epic love story centered around an older man who reads aloud to a woman with Alzheimer's from a faded notebook.</p>
+      <p><strong>Director:</strong> Nick Cassavetes</p>
+      <p><strong>Stars:</strong> Ryan Gosling, Rachel McAdams</p>
+    </div>
+  </div>
+
+  <div class="artist">
+    <iframe width="560" height="315" src="https://www.youtube.com/embed/I7c1etV7D7g?si=1hOEnKQ65bXLUMY5&amp;start=2" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+    <div>
+      <h3>Titanic</h3>
+      <p>A seventeen-year-old aristocrat falls in love with a kind but poor artist aboard the luxurious, ill-fated R.M.S. Titanic.</p>
+      <p><strong>Director:</strong> James Cameron</p>
+      <p><strong>Stars:</strong> Leonardo DiCaprio, Kate Winslet</p>
+    </div>
+  </div>
+</div>
+
+<a href="films.html" class="back">← Back to Home</a>

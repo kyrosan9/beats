@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<style>
+  body{ margin:0; background:#0f1115; font-family: Arial, Helvetica, sans-serif; color:white; }
+  .header{ background:#1b1f26; margin:40px; padding:40px; border-radius:22px; text-align:center; box-shadow:0 6px 12px rgba(0,0,0,0.5); }
+  
+  /* Grid for 2 movies per page */
+  .list{ padding:40px; display:grid; grid-template-columns: 1fr 1fr; gap:30px; }
+  
+  .artist{ display:flex; flex-direction: column; background:#1b1f26; padding:20px; border-radius:20px; border:2px solid #4da3ff; box-shadow:0 6px 12px rgba(0,0,0,0.4); transition: transform 0.3s ease; }
+  .artist:hover{ transform: translateY(-5px); box-shadow: 0 12px 28px rgba(77, 163, 255, 0.45); }
+  
+  /* Video scaling */
+  .video-box { width: 100%; aspect-ratio: 16/9; margin-bottom: 15px; border-radius: 10px; overflow: hidden; }
+  iframe { width: 100%; height: 100%; border: none; }
+
+  .artist h3{ margin:0 0 10px 0; color:white; }
+  .artist p{ margin:5px 0; color:#ddd; font-size: 14px; }
+  .back{ display:block; width:200px; margin:40px auto; text-align:center; padding:12px 20px; background:#5fa3a2; color:#0f1115; text-decoration:none; border-radius:16px; font-weight:bold; }
+  .back:hover{ background-color:#4da3ff; }
+</style>
+</head>
+<body>
+
+
+<div class="header" style="background:#1b1f26; margin:40px; padding:40px; border-radius:22px; text-align:center; box-shadow:0 6px 12px rgba(0,0,0,0.5);">
+  <h1 style="color:white; margin:0; font-size: 2.5rem;">My Film TV Shows</h1>
+  <p style="color:#ddd; margin:10px 0 0 0; font-size: 1.2rem;">Favorite KDramas</p>
+</div>
+
+<div class="list" style="padding:40px; display:grid; grid-template-columns: 1fr 1fr; gap:30px;">
+  <div class="artist" style="display:flex; flex-direction: column; background:#1b1f26; padding:20px; border-radius:20px; border:2px solid #4da3ff; box-shadow:0 6px 12px rgba(0,0,0,0.4);">
+    <iframe width="560" height="315" src="https://www.youtube.com/embed/oqxAJKy0ii4?si=GRVAw6XfwJZPDDX0&amp;start=1" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+    <div>
+      <h3 style="color:white; margin:0 0 10px 0;">Squid Game</h3>
+      <p style="color:#ddd; margin:5px 0;">Debt-ridden contestants play deadly children's games for a massive cash prize.</p>
+      <p style="color:#ddd; margin:5px 0;"><strong>Director:</strong> Hwang Dong-hyuk</p>
+      <p style="color:#ddd; margin:5px 0;"><strong>Stars:</strong> Lee Jung-jae, Park Hae-soo</p>
+    </div>
+  </div>
+
+  <div class="artist" style="display:flex; flex-direction: column; background:#1b1f26; padding:20px; border-radius:20px; border:2px solid #4da3ff; box-shadow:0 6px 12px rgba(0,0,0,0.4);">
+    <iframe width="560" height="315" src="https://www.youtube.com/embed/IN5TD4VRcSM?si=MHYC5hTouPlQO8R7" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+    <div>
+      <h3 style="color:white; margin:0 0 10px 0;">All of Us Are Dead</h3>
+      <p style="color:#ddd; margin:5px 0;">A high school becomes ground zero for a zombie virus outbreak.</p>
+      <p style="color:#ddd; margin:5px 0;"><strong>Director:</strong> Lee JQ, Kim Nam-su</p>
+      <p style="color:#ddd; margin:5px 0;"><strong>Stars:</strong> Park Ji-hu, Yoon Chan-young</p>
+    </div>
+  </div>
+</div>
+
+<a href="tvshow.html" class="back" 
+   style="display:block; width:220px; margin:40px auto; text-align:center; padding:12px 20px; background:#5fa3a2; color:#0f1115; text-decoration:none; border-radius:25px; font-weight:bold; transition: 0.3s;"
+   onmouseover="this.style.backgroundColor='#4da3ff'; this.style.transform='translateY(-3px)';" 
+   onmouseout="this.style.backgroundColor='#5fa3a2'; this.style.transform='translateY(0px)';"
+>← Back to TV Shows</a>

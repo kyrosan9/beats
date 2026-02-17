@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<style>
+  body{ margin:0; background:#0f1115; font-family: Arial, Helvetica, sans-serif; color:white; }
+  .header{ background:#1b1f26; margin:40px; padding:40px; border-radius:22px; text-align:center; box-shadow:0 6px 12px rgba(0,0,0,0.5); }
+  
+  /* Grid for 2 movies per page */
+  .list{ padding:40px; display:grid; grid-template-columns: 1fr 1fr; gap:30px; }
+  
+  .artist{ display:flex; flex-direction: column; background:#1b1f26; padding:20px; border-radius:20px; border:2px solid #4da3ff; box-shadow:0 6px 12px rgba(0,0,0,0.4); transition: transform 0.3s ease; }
+  .artist:hover{ transform: translateY(-5px); box-shadow: 0 12px 28px rgba(77, 163, 255, 0.45); }
+  
+  /* Video scaling */
+  .video-box { width: 100%; aspect-ratio: 16/9; margin-bottom: 15px; border-radius: 10px; overflow: hidden; }
+  iframe { width: 100%; height: 100%; border: none; }
+
+  .artist h3{ margin:0 0 10px 0; color:white; }
+  .artist p{ margin:5px 0; color:#ddd; font-size: 14px; }
+  .back{ display:block; width:200px; margin:40px auto; text-align:center; padding:12px 20px; background:#5fa3a2; color:#0f1115; text-decoration:none; border-radius:16px; font-weight:bold; }
+  .back:hover{ background-color:#4da3ff; }
+   
+/* Back to Home button */
+.back-home{
+  display:block;
+  width:200px;
+  margin:40px auto;
+  text-align:center;
+  padding:12px;
+  background:#5fa3a2;
+  color:#0f1115;
+  text-decoration:none;
+  border-radius:30px;
+  font-weight:bold;
+  box-shadow:0 4px 6px rgba(0,0,0,0.3);
+  transition: transform 0.3s ease, background-color 0.3s ease, box-shadow 0.3s ease;
+}
+
+.back-home:hover{
+  transform: translateY(-3px);
+  background-color:#4da3ff;
+  box-shadow:0 8px 16px rgba(0,0,0,0.5);
+}
+</style>
+</head>
+<body>
+
+<div class="header">
+  <h1>My Film TV Shows</h1>
+  <p>Favorite Romance Series</p>
+</div>
+
+<div class="list">
+  <div class="artist">
+    <div class="video-box">
+      <iframe width="560" height="315" src="https://www.youtube.com/embed/faL_S-7z4_I?si=l61vqksVJICg6ckI&amp;start=3" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+    </div>
+    <h3>The Summer I Turned Pretty 3</h3>
+    <p>A love triangle between one girl and two brothers on a summer beach vacation that changes everything.</p>
+    <p><strong>Director:</strong> Erica Dunton</p>
+    <p><strong>Stars:</strong> Lola Tung, Christopher Briney, Gavin Casalegno</p>
+  </div>
+
+  <div class="artist">
+    <div class="video-box">
+            <iframe width="560" height="315" src="https://www.youtube.com/embed/Aq5h0LC4xJ8?si=dygLP8SOuOowrTlI" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+
+    </div>
+    <h3>My Dearest Nemesis</h3>
+    <p>Two rivals are forced to bridge their differences, leading to a complicated and deep romantic connection.</p>
+    <p><strong>Director:</strong> Lee So-hyun</p>
+    <p><strong>Stars:</strong> Moon Ga-young, Choi Hyun-Wook</p>
+  </div>
+</div>
+
+<a href="tvshow.html" class="back-home">← Back to TV Shows</a>
+
+</body>
+</html>

@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>R&B Favorites</title>
+
+<style>
+body{
+  margin:0;
+  background:#0f1115;
+  font-family: Arial, Helvetica, sans-serif;
+  color:white;
+}
+
+/* Header */
+.header{
+  background:#1b1f26;
+  margin:40px;
+  padding:40px;
+  border-radius:22px;
+  text-align:center;
+  box-shadow:0 6px 12px rgba(0,0,0,0.5);
+}
+
+/* List container */
+.list{
+  padding:40px;
+  display:flex;
+  flex-direction:column;
+  gap:30px;
+}
+
+/* Artist Card */
+.artist{
+  display:flex;
+  gap:20px;
+  background:#1b1f26;
+  padding:20px;
+  border-radius:20px;
+  border:2px solid #4da3ff;
+  box-shadow:0 6px 12px rgba(0,0,0,0.4);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  cursor:pointer;
+}
+
+.artist:hover{
+  transform: translateY(-5px);
+  box-shadow: 0 12px 28px rgba(77, 163, 255, 0.45)
+;
+}
+
+/* Artist image */
+.artist img{
+  width:140px;
+  height:140px;
+  border-radius:50%;
+  object-fit:cover;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.artist img:hover{
+  transform: scale(1.05);
+  box-shadow: 0 10px 20px rgba(77, 163, 255, 0.45)
+;
+}
+
+/* Artist text */
+.artist h3{
+  margin:0 0 10px 0;
+  color:white;
+}
+
+.artist p{
+  margin:5px 0;
+  color:#ddd;
+}
+
+/* Buttons */
+a.song-btn, .back{
+  display:inline-block;
+  padding:12px 20px;
+  background:#5fa3a2;
+  color:#0f1115;
+  text-decoration:none;
+  border-radius:16px;
+  font-weight:bold;
+  box-shadow:0 4px 6px rgba(0,0,0,0.3);
+  transition: transform 0.2s ease, background-color 0.2s ease, box-shadow 0.2s ease;
+  margin-right:10px;
+}
+
+a.song-btn:hover, .back:hover{
+  transform: translateY(-3px);
+  background-color:#4da3ff;
+  box-shadow:0 8px 16px rgba(0,0,0,0.5);
+}
+
+/* Back button */
+.back{
+  display:block;
+  width:200px;
+  margin:40px auto;
+  text-align:center;
+}
+</style>
+</head>
+
+<body>
+
+<div class="header">
+  <h1>R&B Faves</h1>
+  <p>Chill rhythm and modern vibes</p>
+</div>
+
+<div class="list">
+
+<div class="artist">
+  <img src="keshi.jpg" alt="KESHI">
+  <div>
+    <h3>KESHI</h3>
+    <p>A signature blend of dreamy lo-fi hip-hop, soulful R&B, and indie pop.</p>
+    <strong>Featured Songs:</strong>
+    <p>
+      <a class="song-btn" href="https://open.spotify.com/track/3pf5M9sxSecmhjT9gMPwe9?si=f78ae93dcc5d4542" target="_blank">Like That?</a>
+      <a class="song-btn" href="https://open.spotify.com/track/5SlU0Yhi51jobhEiGE4xDv?si=30df7638a9254e4a" target="_blank">2 Soon</a>
+    </p>
+  </div>
+</div>
+
+<div class="artist">
+  <img src="chrisbrown.jpg" alt="Chris Brown">
+  <div>
+    <h3>Chris Brown</h3>
+    <p>R&B powerhouse and prolific entertainer.</p>
+    <strong>Featured Songs:</strong>
+    <p>
+      <a class="song-btn" href="https://open.spotify.com/track/6txAWGckgEGJIhLjhNdtE9?si=abe468e808ea45a5" target="_blank">Residuals</a>
+      <a class="song-btn" href="https://open.spotify.com/track/0t3pcqgBjuAVBgY2oEUIlH?si=e84508ea8f08473d" target="_blank">It Depends</a>
+    </p>
+  </div>
+</div>
+
+<div class="artist">
+  <img src="justinbieber.jpg" alt="Justin Bieber">
+  <div>
+    <h3>Justin Bieber</h3>
+    <p>A global pop phenomenon and R&B-leaning vocalist.</p>
+    <strong>Featured Songs:</strong>
+    <p>
+      <a class="song-btn" href="https://open.spotify.com/track/50kpGaPAhYJ3sGmk6vplg0?si=a48b4d86fdc94c16" target="_blank">Love Yourself</a>
+      <a class="song-btn" href="https://open.spotify.com/track/422PeUrBywndaCCxL6bDBj?si=70d3eaf3ff0d4d1c" target="_blank">Too Long</a>
+    </p>
+  </div>
+</div>
+
+</div>
+
+<a href="MyBeats.html" class="back">← Back to My Beats</a>
+
+</body>
+</html>
+

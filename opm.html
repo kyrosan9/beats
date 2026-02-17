@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>OPM Favorites</title>
+
+<style>
+body{
+  margin:0;
+  background:#0f1115;
+  font-family: Arial, Helvetica, sans-serif;
+  color:white;
+}
+
+/* Header */
+.header{
+  background:#1b1f26;
+  margin:40px;
+  padding:40px;
+  border-radius:22px;
+  text-align:center;
+  box-shadow:0 6px 12px rgba(0,0,0,0.5);
+}
+
+/* List container */
+.list{
+  padding:40px;
+  display:flex;
+  flex-direction:column;
+  gap:30px;
+}
+
+/* Artist Card */
+.artist{
+  display:flex;
+  gap:20px;
+  background:#1b1f26;
+  padding:20px;
+  border-radius:20px;
+  border:2px solid #4da3ff;
+  box-shadow:0 6px 12px rgba(0,0,0,0.4);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  cursor:pointer;
+}
+
+.artist:hover{
+  transform: translateY(-5px);
+  box-shadow: 0 12px 28px rgba(77, 163, 255, 0.45)
+;
+}
+
+/* Artist image */
+.artist img{
+  width:140px;
+  height:140px;
+  border-radius:50%;
+  object-fit:cover;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.artist img:hover{
+  transform: scale(1.05);
+  box-shadow: 0 10px 20px rgba(77, 163, 255, 0.45)
+;
+}
+
+/* Artist text */
+.artist h3{
+  margin:0 0 10px 0;
+  color:white;
+}
+
+.artist p{
+  margin:5px 0;
+  color:#ddd;
+}
+
+/* Buttons */
+a.song-btn, .back{
+  display:inline-block;
+  padding:12px 20px;
+  background:#5fa3a2;
+  color:#0f1115;
+  text-decoration:none;
+  border-radius:16px;
+  font-weight:bold;
+  box-shadow:0 4px 6px rgba(0,0,0,0.3);
+  transition: transform 0.2s ease, background-color 0.2s ease, box-shadow 0.2s ease;
+  margin-right:10px;
+}
+
+a.song-btn:hover, .back:hover{
+  transform: translateY(-3px);
+  background-color:#4da3ff;
+  box-shadow:0 8px 16px rgba(0,0,0,0.5);
+}
+
+/* Back button */
+.back{
+  display:block;
+  width:200px;
+  margin:40px auto;
+  text-align:center;
+}
+</style>
+</head>
+
+<body>
+
+<div class="header">
+  <h1>OPM Favorites</h1>
+  <p>Heartfelt Filipino music</p>
+</div>
+
+<div class="list">
+
+<div class="artist">
+  <img src="maki.jpg" alt="Maki">
+  <div>
+    <h3>Maki</h3>
+    <p>Breakout Filipino singer-songwriter defining modern OPM.</p>
+    <strong>Featured Songs:</strong>
+    <p>
+      <a class="song-btn" href="https://open.spotify.com/track/1Xt0LCOtUG20xgdDEpEWce?si=b47b912a370d4238" target="_blank">Bakit?</a>
+      <a class="song-btn" href="https://open.spotify.com/track/1X9BHY12mpgKejetEtMYrx?si=efb8b433cf19416e" target="_blank">INDIGO (with u)</a>
+    </p>
+  </div>
+</div>
+
+<div class="artist">
+  <img src="mrld.jpg" alt="Mrld">
+  <div>
+    <h3>Mrld</h3>
+    <p>Mellow, acoustic-tinged folk-pop with heartfelt, earnest lyricism.</p>
+    <strong>Featured Songs:</strong>
+    <p>
+      <a class="song-btn" href="https://open.spotify.com/track/61ZPj8acfZj0H6zGxkr6K4?si=c4e48587bd9a4bd7" target="_blank">Ikaw Parin</a>
+      <a class="song-btn" href="https://open.spotify.com/track/4IeuTj1pEHuL9vJSiEqEfR?si=6e771bcc461649e5" target="_blank">Ligaya</a>
+    </p>
+  </div>
+</div>
+
+<div class="artist">
+  <img src="cupofjoe.jpg" alt="Cup of Joe">
+  <div>
+    <h3>Cup of Joe</h3>
+    <p>Melancholic yet hopeful, synth-pop, and alternative rock.</p>
+    <strong>Featured Songs:</strong>
+    <p>
+      <a class="song-btn" href="https://open.spotify.com/track/5tlb0AxuzsMWL2GtEppXGX?si=c75ca77489c343eb" target="_blank">Multo</a>
+      <a class="song-btn" href="https://open.spotify.com/track/0kE1SmlJNLg14dgdo9kJws?si=0bef328edde546f2" target="_blank">Misteryoso</a>
+    </p>
+  </div>
+</div>
+
+</div>
+
+<a href="MyBeats.html" class="back">← Back to My Beats</a>
+
+</body>
+</html>
+

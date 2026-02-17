@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>OPM Favorites</title>
+
+<style>
+body{
+  margin:0;
+  background:#0f1115;
+  font-family: Arial, Helvetica, sans-serif;
+  color:white;
+}
+
+.header{
+  background:#1b1f26;
+  margin:40px;
+  padding:40px;
+  border-radius:22px;
+  text-align:center;
+  box-shadow: 0 6px 12px rgba(0,0,0,0.5);
+}
+
+.list{
+  padding:40px;
+  display:flex;
+  flex-direction:column;
+  gap:30px;
+}
+
+/* Artist Card */
+.artist{
+  display:flex;
+  gap:20px;
+  background:#1b1f26;
+  padding:20px;
+  border-radius:20px;
+  border:2px solid #4da3ff;
+  box-shadow:0 6px 12px rgba(0,0,0,0.4);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  cursor: pointer;
+}
+
+.artist:hover{
+  transform: translateY(-5px);
+  box-shadow: 0 12px 28px #4da3ff;
+}
+
+.artist img{
+  width:140px;
+  height:140px;
+  border-radius:50%;
+  object-fit:cover;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.artist img:hover{
+  transform: scale(1.05);
+  box-shadow: 0 10px 20px #4da3ff;
+}
+
+.artist h3{
+  margin:0 0 10px 0;
+  color:white;
+}
+
+.artist p{
+  margin:5px 0;
+  color:#ddd;
+}
+
+/* Buttons */
+a.song-btn, .back{
+  display:inline-block;
+  padding:12px 20px;
+  background:#5fa3a2;
+  color:#0f1115;
+  text-decoration:none;
+  border-radius:16px;
+  font-weight:bold;
+  box-shadow:0 4px 6px rgba(0,0,0,0.3);
+  transition: transform 0.2s ease, background-color 0.2s ease, box-shadow 0.2s ease;
+  margin-right:10px;
+}
+
+a.song-btn:hover, .back:hover{
+  transform: translateY(-3px);
+  background-color:#4da3ff;
+  box-shadow:0 8px 16px rgba(0,0,0,0.5);
+}
+
+/* Back Button */
+.back{
+  display:block;
+  width:200px;
+  margin:40px auto;
+  text-align:center;
+}
+</style>
+</head>
+
+<body>
+
+<div class="header">
+  <h1>K-POP Faves</h1>
+  <p>Fun, catchy, high-energy pop</p>
+</div>
+
+<div class="list">
+
+<div class="artist">
+  <img src="lngshot.jpg" alt="LNGSHOT">
+  <div>
+    <h3>LNGSHOT</h3>
+    <p>Rising K‑pop boy band known for bold beats, energetic performances, and underdog spirit.</p>
+    <strong>Featured Songs:</strong>
+    <p>
+      <a class="song-btn" href="https://open.spotify.com/track/0kEplasbmZGhmSvotJRqBM?si=d6f3dfb76d8f4bdf" target="_blank">Are You Ready?</a>
+      <a class="song-btn" href="https://open.spotify.com/track/46V2ciN6F5bxjQWityNhkY?si=bcbd71c41d334799" target="_blank">Moonwalkin'</a>
+    </p>
+  </div>
+</div>
+
+<div class="artist">
+  <img src="exo.jpg" alt="EXO">
+  <div>
+    <h3>EXO</h3>
+    <p>"Kings of K-pop" powerhouse from SM Entertainment.</p>
+    <strong>Featured Songs:</strong>
+    <p>
+      <a class="song-btn" href="https://open.spotify.com/track/7GbUWl6qLW1gdngbEV2WDJ?si=a66b92e04dd04da5" target="_blank">Monster</a>
+      <a class="song-btn" href="https://open.spotify.com/track/6ukWoX4AHV76JdYVdKRPk8?si=a465fae2ac6f4322" target="_blank">Lotto</a>
+    </p>
+  </div>
+</div>
+
+<div class="artist">
+  <img src="lesserafim.jpg" alt="LE SSERAFIM">
+  <div>
+    <h3>LE SSERAFIM</h3>
+    <p>Melancholic yet hopeful, synth-pop, and alternative rock.</p>
+    <strong>Featured Songs:</strong>
+    <p>
+      <a class="song-btn" href="https://open.spotify.com/track/24Y63uAvj6Oc9jGuTlhlgf?si=3d738c83fe124ea6" target="_blank">HOT</a>
+      <a class="song-btn" href="https://open.spotify.com/track/6wBpO4Xc4YgShnENGSFA1M?si=79b5e2a859324aee" target="_blank">Sour Grapes</a>
+    </p>
+  </div>
+</div>
+
+</div>
+
+<a href="MyBeats.html" class="back">← Back to My Beats</a>
+
+</body>
+</html>

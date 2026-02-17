@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<link rel="icon" type="image/x-icon" href="images/blog_website_favicon.png">
+<title>Home Page</title>
+
+<style>
+body {
+    margin: 0;
+    font-family: Arial, Helvetica, sans-serif;
+    background: #0f1115;
+    color: white;
+    line-height: 1.6;
+}
+
+header {
+    background:#1b1f26;
+    margin:40px;
+    padding:40px;
+    border-radius:22px;
+    text-align:center;
+}
+
+.profile {
+    display: block;
+    margin: 30px auto;
+    width: 300px;
+    height: 300px;
+    object-fit: cover;
+    border-radius: 50%;
+    box-shadow: 0 6px 14px rgba(0,0,0,0.5);
+}
+
+.intro {
+    max-width: 700px;
+    margin: 20px auto;
+    text-align: center;
+    font-size: 16px;
+    color:#d6d6d6;
+}
+
+.links {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 12px;
+    margin: 30px 0;
+}
+
+.links a {
+    color: #4da3ff
+
+;
+    text-decoration: none;
+    font-weight: bold;
+    transition: color 0.3s ease;
+}
+
+.links a:hover {
+    color: white;
+}
+
+.quote {
+    font-style: italic;
+    text-align: center;
+    margin-bottom: 60px;
+    color: #4da3ff
+;
+}
+
+.navbar {
+    position: fixed;
+    top: 0;
+    right: 0;
+    padding: 15px 30px;
+    background-color: transparent;
+    display: flex;
+    gap: 20px;
+    z-index: 100;
+}
+
+.navbar a {
+    text-decoration: none;
+    font-weight: bold;
+    color: #4da3ff
+
+;
+    transition: color 0.3s ease, transform 0.3s ease;
+}
+
+.navbar a:hover {
+    color: white;
+    transform: translateY(-2px);
+}
+
+@media(max-width:600px){
+    .navbar {
+        flex-direction: column;
+        background-color: #1b1f26;
+        padding: 10px;
+        border-radius:12px;
+    }
+
+    .navbar a {
+        margin: 5px 0;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<div class="navbar">
+    <a href="index.html">Home</a>
+    <a href="photogallery.html">Gallery</a>
+    <a href="MyBeats.html">My Beats</a>
+    <a href="films.html">My Films</a>
+    <a href="tvshow.html">My TV Shows</a>
+</div>
+
+<header>
+    <h1>WELCOME TO MY BLOG</h1>
+</header>
+
+<main>
+
+<img src="kyrowrld.jpg" alt="kyrowrld" class="profile">
+
+<p class="intro">
+Hey there! I’m Zoe Pelito, an IT student who enjoys discovering how technology shapes the way we live and learn. This blog is my little space to share what I’m working on, what I’m learning, and helpful tech ideas along the way. Thanks for stopping by!
+</p>
+
+<hr style="border:1px solid #1b1f26; width:60%;">
+
+<div class="links">
+    <a href="biography.html">About Me</a>
+    <a href="blogstory1.html">IT Was Harder Than I Expected</a>
+    <a href="blogstory2.html">My Escape From Reality</a>
+    <a href="blogstory3.html">Classroom to Cables</a>
+</div>
+
+<p class="quote">“Learn quietly. Grow loudly.”</p>
+
+</main>
+
+</body>
+</html>

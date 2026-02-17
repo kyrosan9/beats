@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<style>
+  body{ margin:0; background:#0f1115; font-family: Arial, Helvetica, sans-serif; color:white; }
+  .header{ background:#1b1f26; margin:40px; padding:40px; border-radius:22px; text-align:center; box-shadow:0 6px 12px rgba(0,0,0,0.5); }
+  
+  /* Grid for 2 movies per page */
+  .list{ padding:40px; display:grid; grid-template-columns: 1fr 1fr; gap:30px; }
+  
+  .artist{ display:flex; flex-direction: column; background:#1b1f26; padding:20px; border-radius:20px; border:2px solid #4da3ff; box-shadow:0 6px 12px rgba(0,0,0,0.4); transition: transform 0.3s ease; }
+  .artist:hover{ transform: translateY(-5px); box-shadow: 0 12px 28px rgba(77, 163, 255, 0.45); }
+  
+  /* Video scaling */
+  .video-box { width: 100%; aspect-ratio: 16/9; margin-bottom: 15px; border-radius: 10px; overflow: hidden; }
+  iframe { width: 100%; height: 100%; border: none; }
+
+  .artist h3{ margin:0 0 10px 0; color:white; }
+  .artist p{ margin:5px 0; color:#ddd; font-size: 14px; }
+  .back{ display:block; width:200px; margin:40px auto; text-align:center; padding:12px 20px; background:#5fa3a2; color:#0f1115; text-decoration:none; border-radius:16px; font-weight:bold; }
+  .back:hover{ background-color:#4da3ff; }
+   
+/* Back to Home button */
+.back-home{
+  display:block;
+  width:200px;
+  margin:40px auto;
+  text-align:center;
+  padding:12px;
+  background:#5fa3a2;
+  color:#0f1115;
+  text-decoration:none;
+  border-radius:30px;
+  font-weight:bold;
+  box-shadow:0 4px 6px rgba(0,0,0,0.3);
+  transition: transform 0.3s ease, background-color 0.3s ease, box-shadow 0.3s ease;
+}
+
+.back-home:hover{
+  transform: translateY(-3px);
+  background-color:#4da3ff
+;
+  box-shadow:0 8px 16px rgba(0,0,0,0.5);
+}
+  
+</style>
+</head>
+<body>
+
+<div class="header">
+  <h1>Action</h1>
+  <p>Favorite Movies by Genre</p>
+</div>
+
+<div class="list">
+  <div class="artist">
+    <iframe width="560" height="315" src="https://www.youtube.com/embed/JwMKRevYa_M?si=XbB_uLUt3qNl_n8C" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+    <div>
+      <h3>Fast & Furious 8</h3>
+      <p>When a mysterious woman seduces Dom into the world of crime, the crew faces trials that will test them like never before.</p>
+      <p><strong>Director:</strong> F. Gary Gray</p>
+      <p><strong>Stars:</strong> Vin Diesel, Jason Statham</p>
+    </div>
+  </div>
+
+  <div class="artist">
+    <iframe width="560" height="315" src="https://www.youtube.com/embed/RBYbqO_FUA4?si=CMjNN4ByYfjPpzrw" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+    <div>
+      <h3>Ip Man</h3>
+      <p>During the Japanese invasion of China, a martial artist uses his skills to defend his people.</p>
+      <p><strong>Director:</strong> Wilson Yip</p>
+      <p><strong>Stars:</strong> Donnie Yen, Simon Yam</p>
+    </div>
+  </div>
+</div>
+
+<a href="films.html" class="back" 
+   style="display:block; width:200px; margin:40px auto; text-align:center; padding:12px 20px; background:#5fa3a2; color:#0f1115; text-decoration:none; border-radius:16px; font-weight:bold; transition: 0.3s;"
+   onmouseover="this.style.backgroundColor='#4da3ff'; this.style.transform='translateY(-3px)';" 
+   onmouseout="this.style.backgroundColor='#5fa3a2'; this.style.transform='translateY(0px)';"
+>← Back to Films</a>
